@@ -1,0 +1,235 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39fa3d8997a24136984ca6e2c99902bc, type: 3}
+  m_Name: ControlesSertao
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.InputActionAsset
+  m_ActionMaps:
+  - m_Name: Gameplay
+    m_Id: 
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: Move
+      m_Type: 0
+      m_ExpectedControlType: 
+      m_Id: 18812bcd-d46c-42a8-9963-1cba3b55709b
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: ToggleMount
+      m_Type: 1
+      m_ExpectedControlType: 
+      m_Id: cde8017b-d70f-4952-9275-67d893050b36
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name: 2DVector
+      m_Id: bdefc87a-d572-4b6f-a223-11245b06f50a
+      m_Path: 2DVector
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Move
+      m_Flags: 4
+    - m_Name: Left
+      m_Id: e87bed35-89f4-4a50-8825-4d01a7dd31ba
+      m_Path: <Keyboard>/leftArrow
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: Right
+      m_Id: 2b866eac-27ed-4dfe-9bdb-d3331768eabd
+      m_Path: <Keyboard>/rightArrow
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: Left
+      m_Id: 699406de-0db7-4ada-a577-5c234b962ba0
+      m_Path: <Keyboard>/a
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: Right
+      m_Id: 3a2ebea9-92ec-4008-bb9e-54e63145758c
+      m_Path: <Keyboard>/d
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: 
+      m_Id: 35d9f4fa-8d95-4967-b014-a0c24f3a96c2
+      m_Path: <Gamepad>/leftStick
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Move
+      m_Flags: 0
+    - m_Name: 
+      m_Id: a92eeaa5-2e2e-439e-8b73-179f07ebd1b9
+      m_Path: <Gamepad>/dpad
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Move
+      m_Flags: 0
+    - m_Name: 
+      m_Id: f0c6ec3a-20e2-4b41-b8d8-2b6e9fa27e2e
+      m_Path: <Gamepad>/buttonEast
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: ToggleMount
+      m_Flags: 0
+    - m_Name: 
+      m_Id: bb7334f7-07b0-4896-862c-3cdba8e49dbc
+      m_Path: <Keyboard>/space
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: ToggleMount
+      m_Flags: 0
+  - m_Name: Quiz
+    m_Id: 
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: Navigate
+      m_Type: 0
+      m_ExpectedControlType: 
+      m_Id: 5f866dd3-6c78-4b3d-bfa4-6ba424ece7f6
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Submit
+      m_Type: 1
+      m_ExpectedControlType: 
+      m_Id: 7b5de5d3-dd50-46dd-95bc-60bd2ca6ec2b
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Option1
+      m_Type: 1
+      m_ExpectedControlType: 
+      m_Id: ccdfd3a9-8b24-4a29-b653-a9b2f1357a79
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Option2
+      m_Type: 1
+      m_ExpectedControlType: 
+      m_Id: 216340e2-ff42-4d64-971a-9542efc57b10
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Option3
+      m_Type: 1
+      m_ExpectedControlType: 
+      m_Id: 46b912cc-0c81-415b-a6f8-d200c52d53bd
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Option4
+      m_Type: 1
+      m_ExpectedControlType: 
+      m_Id: 2ffde30b-c461-4867-8797-99a547d2994a
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name: 
+      m_Id: 6e25f184-2bc4-4227-b349-b6eeb01e6598
+      m_Path: <Gamepad>/leftStick
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Navigate
+      m_Flags: 0
+    - m_Name: 
+      m_Id: 13e3a6f1-9240-49c2-ac2c-6c507d850164
+      m_Path: <Gamepad>/dpad
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Navigate
+      m_Flags: 0
+    - m_Name: 
+      m_Id: 60882ff4-8396-4eb0-858d-f54b2715dcf6
+      m_Path: <Gamepad>/buttonSouth
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Submit
+      m_Flags: 0
+    - m_Name: 
+      m_Id: 6b199caa-bcc9-4182-a902-dcef12d29fd4
+      m_Path: <Keyboard>/enter
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Submit
+      m_Flags: 0
+    - m_Name: 
+      m_Id: d44fe13c-4b28-44a8-b3b2-e8198ced5fc9
+      m_Path: <Keyboard>/space
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Submit
+      m_Flags: 0
+    - m_Name: 
+      m_Id: 4bc7a324-4ec6-4d63-9539-9fc12d1c2ecd
+      m_Path: <Keyboard>/1
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Option1
+      m_Flags: 0
+    - m_Name: 
+      m_Id: 6f530ff6-ba5d-4ded-896a-4086c22a20ad
+      m_Path: <Keyboard>/2
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Option2
+      m_Flags: 0
+    - m_Name: 
+      m_Id: ce4b9678-c499-4ec6-ae3f-a9dbcc242281
+      m_Path: <Keyboard>/3
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Option3
+      m_Flags: 0
+    - m_Name: 
+      m_Id: e16c3f19-be2e-49bd-940c-60d6693e82ad
+      m_Path: <Keyboard>/4
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Option4
+      m_Flags: 0
+  m_ControlSchemes: []
+  m_IsProjectWide: 0
